@@ -1,3 +1,3 @@
-## Serverless Architecture Using Spring Cloud Function &amp; AWS
+# Modern JavaScript &amp; NodeJS
 
 [WIP] 🛠 ⚙️ 💻
